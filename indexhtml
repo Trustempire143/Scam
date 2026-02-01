@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send Me A Message</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { 
+            background: #ff0050; 
+            background: linear-gradient(180deg, #ff0050 0%, #ff5c5c 100%);
+            font-family: -apple-system, system-ui, sans-serif;
+            display: flex; justify-content: center; align-items: center; 
+            height: 100vh; margin: 0; 
+        }
+        .card { 
+            background: white; padding: 30px; border-radius: 30px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2); 
+            width: 90%; max-width: 360px; text-align: center; 
+        }
+        .user-header { margin-top: -65px; }
+        .avatar { 
+            width: 80px; height: 80px; background: #eee; 
+            border-radius: 50%; border: 5px solid white; margin: 0 auto;
+            display: flex; align-items: center; justify-content: center; font-size: 40px;
+        }
+        h2 { margin: 10px 0 5px; font-size: 18px; color: #333; }
+        p { color: #777; font-size: 14px; margin-bottom: 20px; }
+        
+        textarea { 
+            width: 100%; height: 150px; border-radius: 20px; 
+            border: 2px solid #f0f0f0; padding: 15px; font-size: 16px; 
+            outline: none; resize: none; background: #f9f9f9;
+        }
+        textarea:focus { border-color: #ff0050; background: #fff; }
+
+        button { 
+            background: #000; color: white; border: none; 
+            padding: 15px; width: 100%; border-radius: 30px; 
+            font-weight: bold; font-size: 16px; margin-top: 15px; 
+            cursor: pointer; transition: transform 0.1s;
+        }
+        button:hover { background: #222; }
+        button:active { transform: scale(0.95); }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="user-header">
+        <div class="avatar">🤫</div>
+    </div>
+    <h2>Send me anonymous messages!</h2>
+    <p>I'll never know who sent it...</p>
+    
+    <form action="https://formspree.io/f/xwvqbolr" method="POST">
+        <textarea name="message" placeholder="Send me a secret, a question, or a compliment..." required></textarea>
+        <button type="submit">Send!</button>
+    </form>
+</div>
+
+</body>
+</html>
